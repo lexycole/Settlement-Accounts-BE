@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "bank": "GTBank Plc",
+    "name": "Akinsola Jegede Enterprises",
+    "number": "0123456789",
+    "type": "NGN Settlement",
+    "verified": true,
+    "primary": true,
+    "currency": "NGN"
+  },
+  {
+    "id": 2,
+    "bank": "Zenith Bank",
+    "name": "Akinsola Jegede Enterprises",
+    "number": "20089912345",
+    "type": "NGN Settlement",
+    "verified": true,
+    "primary": false,
+    "currency": "NGN"
+  },
+  {
+    "id": 3,
+    "bank": "Mercury (Evolve Bank & Trust)",
+    "name": "Akinsola Jegede Inc.",
+    "number": "****8821",
+    "type": "International USD",
+    "verified": true,
+    "primary": false,
+    "currency": "USD"
+  }
+]
